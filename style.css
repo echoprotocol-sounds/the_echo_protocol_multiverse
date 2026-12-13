@@ -9,7 +9,7 @@ body {
   line-height: 1.55;
 }
 .page { max-width: 1440px; margin: 0 auto; padding: 14px 24px 40px; }
-.page-header { border-bottom: 1px solid #a2a9b1; margin-bottom: 18px; }
+.page-header { border-bottom: none; margin-bottom: 8px; }
 .page-header h1 { font-size: 30px; line-height: 1.2; font-weight: 400; margin: 0 0 7px; color: #111; }
 .article { min-width: 0; }
 .article p { margin: 0 0 16px; }
@@ -19,7 +19,7 @@ body {
   line-height: 1.25;
   font-weight: 400;
   margin: 26px 0 8px;
-  padding-bottom: 4px;
+  padding-bottom: 0;
   border-bottom: 1px solid #a2a9b1;
   color: #111;
 }
@@ -73,7 +73,7 @@ body {
 .article th, .article td { border: 1px solid #a2a9b1; padding: 9px 10px; text-align: left; vertical-align: top; }
 .article thead th { background: #eaecf0; }
 .article tbody th { background: #f8f9fa; width: 19%; }
-.footer { clear: both; border-top: 1px solid #a2a9b1; color: #54595d; font-size: 12px; margin-top: 30px; padding-top: 10px; }
+.footer { clear: both; border-top: 24px solid #a2a9b1; color: #54595d; font-size: 12px; margin-top: 30px; padding-top: 10px; }
 @media (min-width: 1000px) {
   .page { padding-left: 24px; padding-right: 24px; }
   .article { max-width: 100%; }
