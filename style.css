@@ -263,3 +263,32 @@ body {
     padding: 7px;
   }
 }
+
+/* ECHO PROTOCOL — SPACING FIX */
+
+.article h2 {
+  clear: none !important;
+  border: none !important;
+  border-bottom: none !important;
+  padding-bottom: 0 !important;
+  margin-top: 18px !important;
+  margin-bottom: 6px !important;
+}
+
+.article hr {
+  display: none !important;
+}
+
+.page-header {
+  border: none !important;
+  margin-bottom: 12px !important;
+}
+
+.article p {
+  margin-bottom: 10px !important;
+}
+
+.article section {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
